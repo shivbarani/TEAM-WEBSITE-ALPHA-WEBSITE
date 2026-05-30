@@ -1,0 +1,22 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# HTML
+*.html text diff=html
+
+# CSS
+*.css text
+
+# JavaScript
+*.js text
+
+# Markdown
+*.md text diff=markdown
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
